@@ -1162,8 +1162,8 @@ function renderAdmin(){
 }
 function seedOrders(){
   var demo=[
-    {name:"مريم عبد الرحمن",phone:"01012345678",city:"القاهرة",addr:"المعادي، شارع 9، عمارة 12",pay:"cod",items:[{id:"majdool",name:"تمر مجهول فاخر",price:165,qty:2,unit:"كيلو"}],status:"new"},
-    {name:"كريم السيد",phone:"01123456789",city:"الجيزة",addr:"الدقي، شارع التحرير، الدور 3",pay:"online",items:[{id:"honey-flower",name:"عسل زهور طبيعي",price:240,qty:1,unit:"برطمان ٥٠٠ جم"},{id:"almond",name:"لوز مقشر محمص",price:210,qty:1,unit:"نصف كيلو"}],status:"done"}
+    {name:"مريم عبد الرحمن",phone:"01000000000",city:"القاهرة",addr:"المعادي، شارع 9، عمارة 12",pay:"cod",items:[{id:"majdool",name:"تمر مجهول فاخر",price:165,qty:2,unit:"كيلو"}],status:"new"},
+    {name:"كريم السيد",phone:"01111111111",city:"الجيزة",addr:"الدقي، شارع التحرير، الدور 3",pay:"online",items:[{id:"honey-flower",name:"عسل زهور طبيعي",price:240,qty:1,unit:"برطمان ٥٠٠ جم"},{id:"almond",name:"لوز مقشر محمص",price:210,qty:1,unit:"نصف كيلو"}],status:"done"}
   ];
   demo.forEach(function(d){
     var sub=d.items.reduce(function(a,i){return a+i.price*i.qty;},0);
